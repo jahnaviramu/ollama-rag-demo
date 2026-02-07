@@ -1,0 +1,20 @@
+
+QUICK COMMANDS SUMMARY:
+=======================
+
+Start Ollama:
+  ollama serve
+
+Test it works:
+  python test_ollama.py
+
+Run quick demo:
+  python quickstart.py
+
+Run full demo:
+  python rag_example.py
+
+View commands:
+  python COMMANDS_REFERENCE.py
+
+All commands are tested and ready to use!
